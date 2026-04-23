@@ -1,0 +1,167 @@
+[2026-04-23T08:32:10Z] [debug] [TuistSupport] /usr/bin/xcrun swift -suppress-warnings -I /opt/homebrew/Caskroom/tuist/4.176.4 -L /opt/homebrew/Caskroom/tuist/4.176.4 -F /opt/homebrew/Caskroom/tuist/4.176.4 -lProjectDescription -framework ProjectDescription /Users/builder/prod/builder/releases/20260422140838/builds/3/prebuilts/ios/Tuist.swift --tuist-dump
+[2026-04-23T08:32:10Z] [debug] [TuistSupport] TUIST_MANIFEST_START
+{"inspectOptions":{"redundantDependencies":{"ignoreTagsMatching":[]}},"cache":{"upload":true},"url":"https:\/\/tuist.dev","project":{"tuist":{"cacheOptions":{"profiles":{"defaultProfile":{"onlyExternal":{}},"profileByName":{}},"storages":[{"local":{}},{"remote":{}}],"keepSourceTargets":false},"compatibleXcodeVersions":{"all":{}},"swiftVersion":{"buildMetadataIdentifiers":[],"prereleaseIdentifiers":[],"patch":0,"minor":9,"major":5},"plugins":[],"generationOptions":{"registryEnabled":false,"includeGenerateScheme":true,"resolveDependenciesWithSystemScm":false,"buildInsightsDisabled":false,"disableSandbox":true,"enableCaching":false,"additionalPackageResolutionArguments":[],"warningsAsErrors":{"none":{}},"disablePackageVersionLocking":false,"optionalAuthentication":false,"testInsightsDisabled":false,"staticSideEffectsWarningTargets":{"all":{}},"defaultSwiftVersion":"5","enforceExplicitDependencies":false},"installOptions":{"passthroughSwiftPackageManagerArguments":[]}}}}
+TUIST_MANIFEST_END
+
+[2026-04-23T08:32:10Z] [debug] [TuistCacheEE] Using the concurrency limit of 100 for the cache's HTTP connections.
+[2026-04-23T08:32:10Z] [debug] [TuistKit] Using cache profile onlyExternal
+[2026-04-23T08:32:10Z] [notice] [TuistKit] Loading and constructing the graph ["is": section]
+[2026-04-23T08:32:10Z] [notice] [TuistKit] It might take a while if the cache is empty
+[2026-04-23T08:32:10Z] [debug] [TuistSupport] /usr/bin/xcrun swift -suppress-warnings -I /opt/homebrew/Caskroom/tuist/4.176.4 -L /opt/homebrew/Caskroom/tuist/4.176.4 -F /opt/homebrew/Caskroom/tuist/4.176.4 -lProjectDescription -framework ProjectDescription /Users/builder/prod/builder/releases/20260422140838/builds/3/prebuilts/ios/Project.swift --tuist-dump
+[2026-04-23T08:32:10Z] [debug] [TuistSupport] TUIST_MANIFEST_START
+{"schemes":[],"options":{"disableShowEnvironmentVarsInScriptPhases":false,"disableSynthesizedResourceAccessors":false,"textSettings":{},"automaticSchemesOptions":{"enabled":{"codeCoverageEnabled":false,"targetSchemesGrouping":{"byNameSuffix":{"run":["App","Example","Demo"],"build":["Testing","Mocks","Interface","Implementation"],"test":["Tests","IntegrationTests","UITests","SnapshotTests"]}},"testingOptions":0}},"developmentRegion":"en","disableBundleAccessors":false},"name":"MedianIOS","organizationName":"GoNative.io","targets":[{"buildableFolders":[],"sources":{"globs":[{"excluding":[],"type":"alwaysPresent","glob":{"type":"relativeToManifest","pathString":"LeanIOS\/**\/*.swift"}},{"excluding":[],"type":"alwaysPresent","glob":{"pathString":"LeanIOS\/**\/*.m","type":"relativeToManifest"}},{"excluding":[],"type":"alwaysPresent","glob":{"pathString":"LeanIOS\/**\/*.h","type":"relativeToManifest"}}]},"scripts":[],"launchArguments":[],"mergeable":false,"bundleId":"io.gonative.ios.dev","name":"Median","infoPlist":{"file":{"path":{"pathString":"LeanIOS\/MedianIOS-Info.plist","type":"relativeToManifest"}}},"mergedBinaryType":{"disabled":{}},"settings":{"base":{"MARKETING_VERSION":{"string":{"_0":"1.0"}},"OTHER_LDFLAGS":{"string":{"_0":"-ObjC $(inherited)"}},"GCC_PRECOMPILE_PREFIX_HEADER":{"string":{"_0":"YES"}},"SWIFT_OBJC_INTERFACE_HEADER_NAME":{"string":{"_0":"GonativeIO-Swift.h"}},"DEVELOPMENT_LANGUAGE":{"string":{"_0":"en"}},"IPHONEOS_DEPLOYMENT_TARGET":{"string":{"_0":"15.5"}},"ENABLE_BITCODE":{"string":{"_0":"NO"}},"TARGETED_DEVICE_FAMILY":{"string":{"_0":"1,2"}},"HEADER_SEARCH_PATHS":{"string":{"_0":"$(inherited) $(SRCROOT)\/LeanIOS $(SRCROOT)\/LeanIOS\/REFrostedViewController"}},"CURRENT_PROJECT_VERSION":{"string":{"_0":"2"}},"GCC_PREFIX_HEADER":{"string":{"_0":"LeanIOS\/MedianIOS-Prefix.pch"}},"SWIFT_OBJC_BRIDGING_HEADER":{"string":{"_0":"LeanIOS\/GonativeIO-Bridging-Header.h"}},"BUILD_SETTINGS_APP_NAME":{"string":{"_0":"Median"}},"CLANG_ENABLE_MODULES":{"string":{"_0":"YES"}},"ASSETCATALOG_COMPILER_APPICON_NAME":{"string":{"_0":"AppIcon"}},"ENABLE_USER_SCRIPT_SANDBOXING":{"string":{"_0":"NO"}},"SWIFT_VERSION":{"string":{"_0":"5.0"}}},"configurations":[{"settings":{"CODE_SIGN_STYLE":{"string":{"_0":"Automatic"}},"DEVELOPMENT_TEAM":{"string":{"_0":""}},"SWIFT_OPTIMIZATION_LEVEL":{"string":{"_0":"-Onone"}},"CODE_SIGN_IDENTITY":{"string":{"_0":"Apple Development"}}},"variant":"debug","name":{"rawValue":"Debug"}},{"settings":{"SWIFT_COMPILATION_MODE":{"string":{"_0":"wholemodule"}},"CODE_SIGN_IDENTITY":{"string":{"_0":"Apple Development"}},"CODE_SIGN_STYLE":{"string":{"_0":"Automatic"}},"SWIFT_OPTIMIZATION_LEVEL":{"string":{"_0":"-O"}},"DEVELOPMENT_TEAM":{"string":{"_0":""}}},"variant":"release","name":{"rawValue":"Release"}}],"defaultSettings":{"recommended":{"excluding":[]}}},"destinations":["iPhone","iPad"],"deploymentTargets":{"iOS":"15.5"},"product":"app","coreDataModels":[],"entitlements":{"file":{"path":{"pathString":"Project.entitlements","type":"relativeToManifest"}}},"environmentVariables":{},"metadata":{"tags":[]},"resources":{"resources":[{"glob":{"pattern":{"pathString":"LeanIOS\/**\/*.storyboard","type":"relativeToManifest"},"tags":[],"excluding":[]}},{"glob":{"excluding":[],"tags":[],"pattern":{"pathString":"LeanIOS\/**\/*.xib","type":"relativeToManifest"}}},{"glob":{"excluding":[],"tags":[],"pattern":{"type":"relativeToManifest","pathString":"LeanIOS\/**\/*.xcassets"}}},{"glob":{"excluding":[],"tags":[],"pattern":{"pathString":"LeanIOS\/**\/*.json","type":"relativeToManifest"}}},{"glob":{"excluding":[],"tags":[],"pattern":{"pathString":"LeanIOS\/**\/*.js","type":"relativeToManifest"}}},{"glob":{"excluding":[],"tags":[],"pattern":{"type":"relativeToManifest","pathString":"LeanIOS\/**\/*.css"}}},{"glob":{"excluding":[],"tags":[],"pattern":{"pathString":"LeanIOS\/**\/*.html","type":"relativeToManifest"}}},{"glob":{"excluding":[],"tags":[],"pattern":{"type":"relativeToManifest","pathString":"LeanIOS\/**\/*.zip"}}},{"glob":{"excluding":[],"tags":[],"pattern":{"pathString":"LeanIOS\/**\/*.wav","type":"relativeToManifest"}}},{"glob":{"excluding":[],"tags":[],"pattern":{"type":"relativeToManifest","pathString":"LeanIOS\/**\/*.ttf"}}},{"glob":{"excluding":[],"tags":[],"pattern":{"pathString":"LeanIOS\/**\/*.bundle","type":"relativeToManifest"}}},{"glob":{"excluding":[],"tags":[],"pattern":{"pathString":"LeanIOS\/**\/*.xcprivacy","type":"relativeToManifest"}}},{"glob":{"excluding":[],"tags":[],"pattern":{"pathString":"LeanIOS\/**\/*.strings","type":"relativeToManifest"}}},{"glob":{"pattern":{"pathString":"LeanIOS\/iosHeaderImage","type":"relativeToManifest"},"tags":[],"excluding":[]}},{"glob":{"pattern":{"pathString":"LeanIOS\/AppIcon","type":"relativeToManifest"},"tags":[],"excluding":[]}},{"glob":{"pattern":{"type":"relativeToManifest","pathString":"GoogleService-Info.plist"},"tags":[],"excluding":[]}}]},"dependencies":[{"package":{"product":"GoNativeCore","type":{"runtime":{}}}},{"package":{"product":"MedianIcons","type":{"runtime":{}}}},{"package":{"product":"ZipArchive","type":{"runtime":{}}}},{"sdk":{"name":"Foundation","type":"framework","status":"required"}},{"sdk":{"name":"UIKit","type":"framework","status":"required"}},{"sdk":{"name":"CoreGraphics","type":"framework","status":"required"}},{"sdk":{"name":"AudioToolbox","type":"framework","status":"required"}},{"sdk":{"name":"CFNetwork","type":"framework","status":"required"}},{"sdk":{"status":"required","type":"framework","name":"CoreLocation"}},{"sdk":{"status":"required","type":"framework","name":"QuartzCore"}},{"sdk":{"status":"required","type":"framework","name":"Security"}},{"sdk":{"status":"required","type":"framework","name":"SystemConfiguration"}},{"sdk":{"status":"required","type":"framework","name":"Accounts"}},{"sdk":{"status":"required","type":"framework","name":"Social"}},{"sdk":{"status":"required","type":"framework","name":"MessageUI"}},{"sdk":{"status":"required","type":"framework","name":"MediaAccessibility"}},{"sdk":{"status":"required","type":"framework","name":"CoreText"}},{"sdk":{"status":"required","type":"framework","name":"AppTrackingTransparency"}}],"additionalFiles":[],"buildRules":[]},{"buildableFolders":[],"sources":{"globs":[{"glob":{"pathString":"LeanIOSTests\/**\/*.m","type":"relativeToManifest"},"type":"alwaysPresent","excluding":[]}]},"scripts":[],"launchArguments":[],"mergeable":false,"bundleId":"io.gonative.ios.devTests","name":"MedianTests","infoPlist":{"file":{"path":{"type":"relativeToManifest","pathString":"LeanIOSTests\/MedianIOSTests-Info.plist"}}},"mergedBinaryType":{"disabled":{}},"settings":{"configurations":[{"variant":"debug","name":{"rawValue":"Debug"},"settings":{}},{"variant":"release","name":{"rawValue":"Release"},"settings":{}}],"base":{"GCC_PREFIX_HEADER":{"string":{"_0":"LeanIOS\/MedianIOS-Prefix.pch"}},"GCC_PRECOMPILE_PREFIX_HEADER":{"string":{"_0":"YES"}}},"defaultSettings":{"recommended":{"excluding":[]}}},"destinations":["iPad","iPhone"],"coreDataModels":[],"deploymentTargets":{"iOS":"15.5"},"product":"unit_tests","environmentVariables":{},"metadata":{"tags":[]},"dependencies":[{"target":{"name":"Median","status":"required"}}],"additionalFiles":[],"buildRules":[]}],"additionalFiles":[],"packages":[{"remote":{"url":"median.go-native-core","requirement":{"exact":{"_0":{"minor":0,"prereleaseIdentifiers":[],"patch":4,"buildMetadataIdentifiers":[],"major":3}}}}},{"remote":{"url":"median.median-icons","requirement":{"upToNextMajor":{"from":{"major":1,"patch":4,"minor":1,"prereleaseIdentifiers":[],"buildMetadataIdentifiers":[]}}}}},{"remote":{"url":"https:\/\/github.com\/ZipArchive\/ZipArchive","requirement":{"upToNextMajor":{"from":{"major":2,"minor":6,"buildMetadataIdentifiers":[],"patch":0,"prereleaseIdentifiers":[]}}}}}],"resourceSynthesizers":[{"parserOptions":{},"extensions":["stringsdict","strings"],"parser":"strings","templateType":{"defaultTemplate":{"resourceName":"Strings"}}},{"templateType":{"defaultTemplate":{"resourceName":"Assets"}},"parser":"assets","parserOptions":{},"extensions":["xcassets"]},{"templateType":{"defaultTemplate":{"resourceName":"Plists"}},"parser":"plists","parserOptions":{},"extensions":["plist"]},{"templateType":{"defaultTemplate":{"resourceName":"Fonts"}},"parser":"fonts","parserOptions":{},"extensions":["woff","ttf","otf","ttc"]}]}
+TUIST_MANIFEST_END
+
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Transforming project MedianIOS: Deleting /Derived directory
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Transforming project MedianIOS: Synthesizing resource accessors
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Transforming project MedianIOS: Configuring 'disable show environment vars in script' in project targets' script phases
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Transforming project MedianIOS: Generating bundles for libraries'
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Transforming project MedianIOS: Auto-generating project schemes
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Transforming project MedianIOS: Synthesizing Info.plist
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Transforming project MedianIOS: Synthesizing entitlement files'
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Transforming project MedianIOS: Synthesizing privacy manifest files'
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Transforming project MedianIOS: Generating xcshareddata/IDETemplateMacros.plist
+[2026-04-23T08:32:10Z] [debug] [TuistKit] Transforming workspace MedianIOS: Signing the workspace
+[2026-04-23T08:32:10Z] [debug] [TuistKit] Transforming workspace MedianIOS: Including .xcodesample.plist
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Transforming workspace MedianIOS: Generating xcshareddata/IDETemplateMacros.plist
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Transforming graph MedianIOS: Mapping MODULE_MAP build setting to -fmodule-map-file compiler flag
+[2026-04-23T08:32:10Z] [debug] [TuistDependencies] Transforming graph MedianIOS: Aligning external target platforms with locals'
+[2026-04-23T08:32:10Z] [debug] [TuistDependencies] Transforming graph MedianIOS: Tree-shaking orphan external targets (e.g. test targets)
+[2026-04-23T08:32:10Z] [debug] [TuistKit] Transforming graph MedianIOS: Tree-shaking nodes
+[2026-04-23T08:32:10Z] [debug] [TuistKit] Transforming graph MedianIOS: Aligning workspace projects with the graph's
+[2026-04-23T08:32:10Z] [debug] [TuistSupport] /usr/bin/xcrun swift --version
+[2026-04-23T08:32:10Z] [debug] [TuistSupport] Apple Swift version 6.2.3 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+Target: arm64-apple-macosx26.0
+
+[2026-04-23T08:32:10Z] [info] [TuistCacheEE] Using cache binaries for the following targets: 
+[2026-04-23T08:32:10Z] [debug] [TuistKit] Transforming graph MedianIOS: Tree-shaking nodes
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Transforming graph MedianIOS: Auto-generating workspace scheme
+[2026-04-23T08:32:10Z] [debug] [TuistSupport] /usr/bin/xcrun swift -suppress-warnings -I /opt/homebrew/Caskroom/tuist/4.176.4 -L /opt/homebrew/Caskroom/tuist/4.176.4 -F /opt/homebrew/Caskroom/tuist/4.176.4 -lProjectDescription -framework ProjectDescription /Users/builder/prod/builder/releases/20260422140838/builds/3/prebuilts/ios/Tuist.swift --tuist-dump
+[2026-04-23T08:32:10Z] [debug] [TuistSupport] TUIST_MANIFEST_START
+{"inspectOptions":{"redundantDependencies":{"ignoreTagsMatching":[]}},"cache":{"upload":true},"url":"https:\/\/tuist.dev","project":{"tuist":{"installOptions":{"passthroughSwiftPackageManagerArguments":[]},"swiftVersion":{"minor":9,"buildMetadataIdentifiers":[],"prereleaseIdentifiers":[],"patch":0,"major":5},"compatibleXcodeVersions":{"all":{}},"generationOptions":{"buildInsightsDisabled":false,"testInsightsDisabled":false,"registryEnabled":false,"resolveDependenciesWithSystemScm":false,"additionalPackageResolutionArguments":[],"optionalAuthentication":false,"warningsAsErrors":{"none":{}},"includeGenerateScheme":true,"disablePackageVersionLocking":false,"enforceExplicitDependencies":false,"disableSandbox":true,"defaultSwiftVersion":"5","enableCaching":false,"staticSideEffectsWarningTargets":{"all":{}}},"cacheOptions":{"keepSourceTargets":false,"storages":[{"local":{}},{"remote":{}}],"profiles":{"profileByName":{},"defaultProfile":{"onlyExternal":{}}}},"plugins":[]}}}
+TUIST_MANIFEST_END
+
+[2026-04-23T08:32:10Z] [debug] [TuistSupport] xcode-select -p
+[2026-04-23T08:32:10Z] [debug] [TuistSupport] /Applications/Xcode.app/Contents/Developer
+
+[2026-04-23T08:32:10Z] [notice] [TuistGenerator] Generating workspace MedianIOS.xcworkspace ["is": section]
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Starting concurrent generation of 1 projects
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Task STARTED for project MedianIOS on thread <NSThread: 0x8e7092fc0>{number = 12, name = (null)}
+[2026-04-23T08:32:10Z] [notice] [TuistGenerator] Generating project MedianIOS
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Setting up workspace data for project MedianIOS
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Determining project constants for project MedianIOS
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Creating PBXProj for project MedianIOS
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Generating project groups for project MedianIOS
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Generating project files for project MedianIOS
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Fetching all project dependencies for MedianIOS
+[2026-04-23T08:32:10Z] [debug] [TuistCore] allProjectDependencies: MedianIOS with 2 targets
+[2026-04-23T08:32:10Z] [debug] [TuistCore] allProjectDependencies: MedianIOS finished with 15 refs
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Fetched 15 dependencies for MedianIOS
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Generating project config for project MedianIOS
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Generating project config for MedianIOS
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Generating 2 build configurations for project MedianIOS
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Finished generating project config for MedianIOS
+[2026-04-23T08:32:10Z] [debug] [TuistGenerator] Generating PBXProject for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Generating targets for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Generating 2 targets for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Generating target Median in project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Starting generation for target Median
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Creating PBXNativeTarget for Median
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating synchronized groups for Median
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating pre-scripts for Median
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating target config for Median
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Generating target config for Median in project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Generating 2 build configurations for target Median
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Finished generating target config for Median
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating build phases for Median
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating links for Median
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating post-scripts for Median
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating build rules for Median
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Finished generation for target Median
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Finished generating target Median in project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Generating target MedianTests in project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Starting generation for target MedianTests
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Creating PBXNativeTarget for MedianTests
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating synchronized groups for MedianTests
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating pre-scripts for MedianTests
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating target config for MedianTests
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Generating target config for MedianTests in project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Generating 2 build configurations for target MedianTests
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Finished generating target config for MedianTests
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating build phases for MedianTests
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating links for MedianTests
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating post-scripts for MedianTests
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating build rules for MedianTests
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Finished generation for target MedianTests
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Finished generating target MedianTests in project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Generating target dependencies for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Generating dependencies for 2 targets
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Target Median has 0 dependencies
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Target MedianTests has 1 dependencies
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] TargetGenerator: Finished generating target dependencies
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Finished generating target dependencies for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Generating test target identity for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Generating Swift package references for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Processing 3 packages for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Processing remote package median.go-native-core for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Processing remote package median.median-icons for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Processing remote package https://github.com/ZipArchive/ZipArchive for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Finished processing Swift package references for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Creating GeneratedProject for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Generating project schemes for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] SchemeDescriptorsGenerator: Generating 1 project schemes for MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] SchemeDescriptorsGenerator: Generating project scheme Median
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] SchemeDescriptorsGenerator: Finished generating project schemes for MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Removing empty auxiliary groups for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Creating XcodeProj and ProjectDescriptor for project MedianIOS
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Task COMPLETED for project MedianIOS on thread <NSThread: 0x8e7092fc0>{number = 12, name = (null)}
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Finished concurrent generation of 1 projects
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Creating generated projects dictionary
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Generating workspace structure
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Creating workspace data and children elements
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Generating workspace schemes
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] SchemeDescriptorsGenerator: Generating 2 workspace schemes
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] SchemeDescriptorsGenerator: Generating workspace scheme Generate Project
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] SchemeDescriptorsGenerator: Generating workspace scheme MedianIOS-Workspace
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] SchemeDescriptorsGenerator: Finished generating workspace schemes
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Creating and returning WorkspaceDescriptor
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Side effect: create file /Users/builder/prod/builder/releases/20260422140838/builds/3/prebuilts/ios/Derived/Sources/TuistStrings+Median.swift
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Side effect: create file /Users/builder/prod/builder/releases/20260422140838/builds/3/prebuilts/ios/Derived/Sources/TuistAssets+Median.swift
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Side effect: create file /Users/builder/prod/builder/releases/20260422140838/builds/3/prebuilts/ios/Derived/Sources/TuistPlists+Median.swift
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Side effect: create file /Users/builder/prod/builder/releases/20260422140838/builds/3/prebuilts/ios/Derived/Sources/TuistFonts+Median.swift
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Side effect: create file /Users/builder/prod/builder/releases/20260422140838/builds/3/prebuilts/ios/Derived/Sources/TuistBundle+Median.swift
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Side effect: create file /Users/builder/prod/builder/releases/20260422140838/builds/3/prebuilts/ios/MedianIOS.xcworkspace/.tuist-generated
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Side effect: delete file /Users/builder/prod/builder/releases/20260422140838/builds/3/prebuilts/ios/MedianIOS.xcworkspace/.xcodesamplecode.plist
+[2026-04-23T08:32:11Z] [notice] [TuistGenerator] Resolving package dependencies using xcodebuild
+[2026-04-23T08:32:11Z] [debug] [TuistSupport] xcodebuild -resolvePackageDependencies -workspace /Users/builder/prod/builder/releases/20260422140838/builds/3/prebuilts/ios/MedianIOS.xcworkspace -list
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Command line invocation:
+    
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -resolvePackageDependencies -workspace /Users/builder/prod/builder/releases/20260422140838/builds/3/prebuilts/ios/MedianIOS.xcworkspace -list
+
+
+[2026-04-23T08:32:11Z] [error] [TuistGenerator] 2026-04-23 03:32:11.485 xcodebuild[76743:40529441] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Resolve Package Graph
+
+[2026-04-23T08:32:11Z] [error] [TuistGenerator] 2026-04-23 03:32:11.611 xcodebuild[76743:40529441] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] 
+
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] 
+Resolved source packages:
+
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator]   GoNativeCore: median.go-native-core @ 3.0.4
+  ZipArchive: https://github.com/ZipArchive/ZipArchive @ 2.6.0
+  MedianIcons: median.median-icons @ 1.1.4
+
+
+[2026-04-23T08:32:11Z] [debug] [TuistGenerator] Information about workspace "MedianIOS":
+    Schemes:
+        Generate Project
+        Median
+        MedianIOS-Workspace
+
+
+[2026-04-23T08:32:11Z] [notice] [TuistKit] Total time taken: 1.098s
+[2026-04-23T08:32:11Z] [debug] [Noora] Success alert: ✔ Success 
+  - Message: Project generated.
